@@ -52,5 +52,8 @@
   },
   "bugs": {
     "url": "https://github.com/gatsbyjs/gatsby/issues"
+  },
+  "overrides": {
+    "webpack-dev-middleware": "^7.4.6"
   }
 }
